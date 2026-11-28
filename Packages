@@ -768,6 +768,25 @@ Name: Atria
 Icon: https://img.chariz.cloud/icon/atria/icon@3x.png
 Depiction: https://chariz.com/get/atria
 
+Package: com.johndie.triggr
+Architecture: iphoneos-arm64e
+Version: 2.1.0
+Maintainer: Jond_ie
+Installed-Size: 2156
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, firmware (>= 15.0)
+Filename: debs/triggr_2.1.0_zh-Hans_6.deb
+Size: 315888
+MD5sum: 0d1102950c1ec3fbd2470c4ceb804ff0
+SHA1: 548da1b550b027c650b603cca2c214c8b3d1a82d
+SHA256: 6e7beea0f1c02030185a068f1a91fadf45fd02e3c3d6a1ab62a6171c7f09b66d
+SHA512: 7e4ac14abc103952ae4d91a6fd332962c1f36cf8e5159bc1908b7e54661544bfafe1e983e4345f9f58b210054e02a168136d8e1f0a55e6eb946d6652bf47e9c8
+Section: 插件
+Description: Make any button, gesture or event do anything you want. Activator, rebuilt for iOS 15 to 27 on Rootless and RootHide jailbreaks: buttons, screen edges, the status bar, gestures, calls, music, Wi-Fi and times of day, with conditions and sequences.
+Name: Triggr
+Author: Jond_ie
+Depiction: https://jond-ie.github.io/repo/depictions/com.johndie.triggr.html
+SileoDepiction: https://jond-ie.github.io/repo/depictions/com.johndie.triggr.json
+
 Package: wiki.qaq.umbra.patcher
 Architecture: iphoneos-arm64e
 Version: 3.0-2
