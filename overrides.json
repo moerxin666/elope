@@ -2,5 +2,9 @@
   "cum.mo.hidevpn_1.1_iphoneos-arm64e.deb": {
     "name": "Hidevpn",
     "desc": ""
+  },
+  "systembox_1.0-3-1_无根.deb": {
+    "name": "systembox",
+    "desc": ""
   }
 }
