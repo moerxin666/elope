@@ -786,6 +786,24 @@ Name: Atria
 Icon: https://img.chariz.cloud/icon/atria/icon@3x.png
 Depiction: https://chariz.com/get/atria
 
+Package: com.gou.systembox
+Architecture: iphoneos-arm64e
+Version: 1.0-3-1
+Maintainer: 🐶
+Installed-Size: 688
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/systembox_1.0-3-1_无根.deb
+Size: 141408
+MD5sum: 7c1331e760cef21dc7ad84cc142161e4
+SHA1: ec7958d04c0c2dce022664b302c2f8bf6dc51465
+SHA256: ad965d8e28b05336101076e2ac9c609fb46f4008cdea00cda776552abd59639a
+SHA512: 3db96109e64d044f96f695521947e48b570606711b6b826859d8a3772b216b3fc13ae01bf0d569ced197c7cdc48a812efd6ca8d853f52f0c366721669ae17143
+Section: 插件
+Description: cool
+Name: systembox
+Author: 🐶
+
 Package: com.johndie.triggr
 Architecture: iphoneos-arm64e
 Version: 2.1.0
