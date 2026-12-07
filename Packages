@@ -439,6 +439,30 @@ Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=blockwaupd
 Sponsor: thebigboss.org <http://thebigboss.org>
 dev: 0xkuj
 
+Package: com.axs.keyboardcat
+Architecture: iphoneos-arm64e
+Version: 5.2.0-19
+Maintainer: Axs
+Installed-Size: 588
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.axs.keyboardcat_5.2.0-19_iphoneos-arm64e.deb
+Size: 100228
+MD5sum: 6ade02cd5ce2f8ffcd6d73249486118b
+SHA1: bbca43e1243d335cc7a1d0af7454768113b2826b
+SHA256: 1ca1d49c5b94460e734fd4f2236074a70400d08eac070a7b485588b87d0adfc1
+SHA512: 25af696183beaf212fece152aa096e5b8ad740ffad9c215099b1c203ead53eb688c729d6e31c61f248b8b83461bad817f201b5cb6a8c41be64dc63b6967e1f8d
+Section: 插件
+Description: 在键盘上养只小猫，打字时陪你拍键、跳跃、探头。
+ * 按下不同位置的键，经典伸爪的小猫会转头看过去，瞳孔跟着按键和爪尖移动。收爪后回正，闲下来还会四处张望。
+ * 七种动画玩法：经典伸爪、小猫跳键、键帽探头、猫拳盖章、双爪合拍、尾巴扫键、猫耳弹泡。
+ * 在设置里可以把小猫调到原大小的 60%–150%，也可以换成橘猫、薄荷绿或莓果粉。选择「自动配色」可随系统深浅模式切换，并分别自定义身体、爪子、眼眶、瞳孔、胡须等部位的颜色。
+ * 支持系统键盘、百度输入法、微信输入法及其他输入法(自测)，可分别开启或关闭。
+Name: KeyboardCat
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/keyboardcat.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
+
 Package: com.axs.snapper3tag
 Architecture: iphoneos-arm64e
 Version: 5.2.0-326
