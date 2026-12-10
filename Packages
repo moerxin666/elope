@@ -788,6 +788,23 @@ Depiction: https://pinpal.github.io/Sileo-Depiction-WebViews/?json=https://raw.g
 SileoDepiction: https://raw.githubusercontent.com/AnubisTweaks/AnubisTweaks.github.io/main/assets/json/translux/translux.json
 Icon: https://raw.githubusercontent.com/AnubisTweaks/AnubisTweaks.github.io/main/assets/icons/translux/icon.png
 
+Package: iya.banana.ios27animation
+Architecture: iphoneos-arm64e
+Version: 2.0
+Maintainer: Banana
+Installed-Size: 3360
+Depends: firmware (>= 15.0), firmware (<< 19.0), mobilesubstrate, preferenceloader
+Filename: debs/iya.banana.ios27animation_2.0_iphoneos-arm64e.deb
+Size: 730228
+MD5sum: e601a0e04c62382330468e79c8818424
+SHA1: 212ec46e029047c30b757031fbc367ff520b9709
+SHA256: 1bda2475c9cdbfb5424461f8b0460d32bedcf5b9b3259986f02b446e033792a3
+SHA512: f6d5b224dc77df0774185136ef7fb919cd9bc9961503ced80e8f6de872a857564693d38b382150d3251be741a0ff3fbc12728111de4f5ac3d0188b6ba51bf9eb
+Section: 插件
+Description: iOS27-inspired system animations for iOS15-18.
+Name: iOS27 Animation
+Author: Banana
+
 Package: me.lau.atria
 Architecture: iphoneos-arm64e
 Version: 1.4.1
@@ -886,3 +903,27 @@ Section: 插件
 Description: Hide custom firmware from apps in RootHide environments.
 Name: Umbra (RootHide Manager)
 Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+
+Package: com.axs.ios16dao
+Architecture: iphoneos-arm64e
+Version: 5.2.0-244
+Maintainer: Axs
+Installed-Size: 704
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist
+Filename: debs/动态岛dynamicisland_arm64e.deb
+Size: 122156
+MD5sum: 0040d6aef017308e36922aab1f335f50
+SHA1: 5f895ed800d56f547e1df4d9d2e70ed61cd6e595
+SHA256: de7f15fafd2177ff395dce154add67b6f64ce0f92d6e74f9d23b1bb704313728
+SHA512: 1941f4e8c8a9abac1a2d9bd404eab54bb71ea3431150f2d8b4416767b2b21d559246cfd41a80f99537549fb57b82d314f985666e60e7bfc98cd6ae488877b67d
+Section: 插件
+Description: 一款市面上最优秀、功能最完整、最稳定的灵动岛插件。付费插件，150缘，授权校验联系:VCR66T
+ * 1. 动态岛自定义背景，支持 PNG/JPG/GIF/MP4。
+ * 2. 录屏的时候，可以隐藏原生岛黑色区域，让效果更美观。
+ * 3. 内置纯代码灵动光圈（如彩虹环、彩虹流星、舞台灯、跑马灯、纯色线框）、漂亮的七彩随机光圈阴影等特效。
+ * 4. 灵动岛左右两侧自定义png图片帧率动画（如写轮眼、跳舞等玩法）。
+ * 5. 本插件无需任何依赖、支持手势录屏触发，已经达到极致水平。
+Name: ios16~17动态岛
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/dynamicnotland.png
+SileoDepiction: https://axs66.github.io/pro/sileodepiction/ios16dao/js.json
