@@ -188,22 +188,6 @@ Icon: https://img.chariz.cloud/icon/alderis/icon@3x.png
 Support: https://hashbang.productions/support/
 dev: hbang
 
-Package: com.hk.atria.cn.rl
-Architecture: iphoneos-arm64e
-Version: 1.4.1
-Maintainer: 妖刀
-Depends: mobilesubstrate
-Filename: debs/Atria_简体中文包_RootHide.deb
-Size: 8720
-MD5sum: 0e7acbded73e79e64a3442ed2c6af4ed
-SHA1: 6421e5a3497b48999d26a6a210516184d4f27831
-SHA256: b42936db14a14fee832ce533979311220e01e3272d4972b99b73dfcd4a4c1ac2
-SHA512: 5322439d11ca6c0fc54bb506fb04a3c2e351f63aa93fb573233e7333dfb2811027972b7877fd810db08105054b813a83dea59359244620a95ee6683d54a42f2e
-Section: 插件
-Description: Atria 简体中文包(RootHide)。
-Name:  Atria 简体中文包(RootHide)
-Author: Alucard/妖刀
-
 Package: com.dao.prefnest
 Architecture: iphoneos-arm64e
 Version: 1.2.3
@@ -354,26 +338,6 @@ Name: Hello Folder
 Author: zqbb
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.orzfolder
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.orzfolder
-
-Package: cn.zqbb.stopautolaunchapps
-Architecture: iphoneos-arm64e
-Version: 2.5
-Maintainer: zqbb
-Installed-Size: 1120
-Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0)
-Conflicts: zp.stopautolaunchapps
-Filename: debs/cn.zqbb.stopautolaunchapps_2.5_iphoneos-arm64e.deb
-Size: 254952
-MD5sum: 10ecfd412cf9df7f3d643bc574f4a3f2
-SHA1: 2ec33e856e953fcde5347dc9eb831e03acee04ec
-SHA256: 0b7d5c67b6ea9c97cdb34418c21ce47e312ad166465d33fbb5332aaa892d3dfa
-SHA512: 6560c86a53a9a8b2af091ff0cd692249387cf86aee10ecdc50857c35a04771939d0ff320e6cf4cf716ab903ecadf0f154002958b0e243c4b36f84855921718c7
-Section: 插件
-Description: 别在后台热加载app咯! 
- - 优点:节约内存,少杀后台.
-Author: zqbb
-Name: Hello 3Q
-SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.stopautolaunchapps
 
 Package: com.0xkuj.blockwaupdates
 Architecture: iphoneos-arm64e
