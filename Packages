@@ -299,6 +299,29 @@ Name: SquidExtender(激活码版)
 Author: SquidForce, Backup
 SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidextender/depiction.json
 
+Package: cn.zqbb.fix120hz
+Architecture: iphoneos-arm64e
+Version: 3.3.3-3
+Maintainer: zqbb
+Installed-Size: 1216
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: debs/cn.zqbb.fix120hz_3.3.3-3_iphoneos-arm64e.deb
+Size: 413408
+MD5sum: 98811b3beab76487759c0aa8a807be99
+SHA1: f452915a76eb552da9eec8ebb7e8f633cab8635f
+SHA256: 07ce9907b66f0427b8c4409dab4523f65fa246012f0ecbe6cf28fd97eb02136c
+SHA512: 39cf13b1db398167ff3b5ced367a59b0fbb7c9690ad240ab8c619c6e48b383ef08159b911a9f548ae8b21a2679f0a30553c0d646e9fc9581778d06835acbd169
+Section: 插件
+Description:
+ - Unlock dynamic refresh rate from 80hz to 120hz
+ - .
+ - 解锁动态刷新率80hz到120hz.
+Name: Hello 120Hz
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
+
 Package: com.0xkuj.blockwaupdates
 Architecture: iphoneos-arm64e
 Version: 1.1
