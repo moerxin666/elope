@@ -452,6 +452,24 @@ Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/zzfilter.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/zzfilter/js.json
 
+Package: com.bvm.wuzeililiang
+Architecture: iphoneos-arm64e
+Version: 1.0.1-1
+Maintainer: BVN
+Installed-Size: 328
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.bvm.wuzeililiang_1.0.1-1_iphoneos-arm64e.deb
+Size: 100380
+MD5sum: 9f61cb6dbff6cc4a1af54c7a83c8fbab
+SHA1: 36f12d6edc7c9c0d0e410cae50a5eea72b328b21
+SHA256: eeb7aa481636fb91016e4f50cc2afb95bbe910eca37fdecc4fad2df73870a0ce
+SHA512: 9e3b52d66c76701665337d3553fc977387772c13d52c7ae58c76bf28ceecde43536db3c78487bed22a86fd93fa79104be89996cdf6d6a93fbbbed607f3ef9b46
+Section: 插件
+Description: 乌贼三件套通杀插件，内置 DCrack 离线授权（本地生成、绑定设备、无需激活服务器）
+Name: 乌贼本地离线授权
+Author: BVN
+icon: https://huayuarc.github.io/icon/wuzeililiang.jpg
+
 Package: com.iosdump.appdata
 Architecture: iphoneos-arm64e
 Version: 2.7.5
