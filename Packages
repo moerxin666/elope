@@ -711,6 +711,27 @@ Description: iOS27-inspired system animations for iOS15-18.
 Name: iOS27 Animation
 Author: Banana
 
+Package: me.lau.atria
+Architecture: iphoneos-arm64e
+Version: 1.4.1-11
+Maintainer: ren7995
+Installed-Size: 1008
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: com.irepo.boxy4, me.kritanta.homepluspro, acreson.rootless.cj.atria
+Filename: debs/me.lau.atria_1.4.1-11_iphoneos-arm64e.deb
+Size: 446908
+MD5sum: 103752fe580936887ee913bc71ea7efe
+SHA1: daf1110918257e7b7040bde95dee7802b8e95eeb
+SHA256: b984549d9212bfb7b899983f1e8564f89c55171d44143720540eece11e61483c
+SHA512: 3dd62b180e9446c223a56c239264281f56c94c956d40fa45ba5234d72e16a675ae9cae19b3767bbd1f0249b591afd12299b89af960d9d81f157a7110e66d6024
+Section: 插件
+Description: iOS 13-16 自定义桌面图标布局，可以修改5x5布局，移除APP名称显示！美化桌面，[1.4.1-11: 二进制补丁版,在原版 dylib 上最小化修补,修复 iOS17 待机模式(StandBy)崩溃;不重编译,规避 1.4.1-9/10 无法加载/开机卡死的问题]
+Name: Atria
+Author: ren7995
+Sponsor: ren7995
+icon: https://huayuarc.github.io/icon/Atria.png
+
 Package: com.gou.systembox
 Architecture: iphoneos-arm64e
 Version: 1.0-3-1
