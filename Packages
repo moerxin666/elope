@@ -79,11 +79,11 @@ Version: 0.0.8
 Maintainer: roothide
 Installed-Size: 132
 Filename: debs/com.roothide.patchloader_0.0.8_iphoneos-arm64e.deb
-Size: 3930
-MD5sum: 50811beb07159320a3606de37b4604dc
-SHA1: a5e692536cf006f32a80be98131c546047405643
-SHA256: ed3d0c2e72865e70166752d8508006a9a32b4d76407fb838a2c485d5e6613d3a
-SHA512: 6c9a305bff836dc4bf686472425bf634af88eb62c9cd0c6131ed74982987c3c584d3aafee44cb87baddbd82f8ce95a805b7e12b8ea6735a831c7aa4905fef729
+Size: 8542
+MD5sum: 8ea10ffbdb48fb956f011dd3b13c2d1c
+SHA1: 2a8948536fc1ddff4171c4a122d3be5f30db98ef
+SHA256: 0ba3bd176e99f6eea655e51bcff3bb650d2cb2e2aa9b2fe07f80c3493d17e0f5
+SHA512: 7099a816f04dec4db9a26df65b7489c6382405ec1772f7707b2666dad508df9f479926de0e6fc820f9e463d6133715e6a7a9224f6b86a00a129d74e55caca878
 Section: 依赖
 Description: RootHide Dynamic Patches Loader
 Tag: role::developer
@@ -137,11 +137,11 @@ Maintainer: ProcursusTeam <support@procurs.us>
 Installed-Size: 340
 Depends: mobilesubstrate
 Filename: debs/preferenceloader_2.2.8_iphoneos-arm64e.deb
-Size: 15816
-MD5sum: 621ec4c3191efae712a22fcd72233690
-SHA1: e691ab207e6a9af4a432af3e53432d83e94d72a7
-SHA256: 3c9cbbd49afea965457d8be48245df1c798270042482b6281476e0534163a4eb
-SHA512: bfc1a40c8d30c333f4427b13c61118b117742aa3b98d9661fca93ab0aa6ca77d4594271f57872f0d5ec5537143ec938ae8c4449b54b6d37e0cb0c0f2e191fdb6
+Size: 39134
+MD5sum: 1349c350d400b055b78de8c656d1d258
+SHA1: dcabcc253c549adedc6c749ab3c7f50a795c4124
+SHA256: 7b35f7e2ceb29f1a09b19752a0a2a3741728fed792af17f1a307ebba175178f0
+SHA512: 1400c8d84763bf926aedf4d4ac7268c371f5e3c545df9e21afb01976c485dce34469b311a73608bf689623358a463d3b2c256fd064de634a6aeeb3983593614d
 Section: 依赖
 Description: load preferences in style
 Author: Dhinak G <dhinak@dhinak.net>
@@ -152,13 +152,13 @@ Architecture: iphoneos-arm64e
 Version: 2.0.1
 Maintainer: roothide
 Installed-Size: 300
-Depends: com.roothide.patchloader(>= 0.0.4)
+Depends: com.roothide.patchloader (>= 0.0.4)
 Filename: debs/rootless-compat_2.0.1_iphoneos-arm64e.deb
-Size: 42110
-MD5sum: 61b06ff7e409d2eebef5e34fe28be38d
-SHA1: 1cbd3ff9fe3ab966b99eec7fdc08bc48596ae6b3
-SHA256: d255796e2fc7cd1b849cd376414e7a62bb0a2c7d149115b344e00f422371298d
-SHA512: b991c042024e37a5d8d119dd6e6a8707a7f126675a097ae59ccc5098b8ae189ffa3165178c8fe292917ea33a12eeda09a81cc620c24cec2704acedb0c92409b3
+Size: 92252
+MD5sum: 7239b17f8292a3207c2db6ec22113870
+SHA1: bda7d4acfb80fbda7800fe0b67a56997a4c04337
+SHA256: 3624e0af1cc8f873e9cf8b53515044db9abc901a0f32535ea8df1a9b15001766
+SHA512: 7460c2ded5c31908187906925775b3e92bc2d2ed6ab8cfe629a551b245e5c28690930b2ad3a1abe41b35f7822919aad1d4b1ae7738c1aab33184c4f33c01fea2
 Section: 依赖
 Description: Compat Layer for Rootless Tweaks
 Name: rootless-compat
@@ -350,14 +350,14 @@ Architecture: iphoneos-arm64e
 Version: 5.2.0-19
 Maintainer: Axs
 Installed-Size: 588
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate, preferenceloader
 Filename: debs/com.axs.keyboardcat_5.2.0-19_iphoneos-arm64e.deb
-Size: 100228
-MD5sum: 6ade02cd5ce2f8ffcd6d73249486118b
-SHA1: bbca43e1243d335cc7a1d0af7454768113b2826b
-SHA256: 1ca1d49c5b94460e734fd4f2236074a70400d08eac070a7b485588b87d0adfc1
-SHA512: 25af696183beaf212fece152aa096e5b8ad740ffad9c215099b1c203ead53eb688c729d6e31c61f248b8b83461bad817f201b5cb6a8c41be64dc63b6967e1f8d
+Size: 328280
+MD5sum: ca2b386f39ff95e19285982a76d6b565
+SHA1: dda6f45c31ad2073829dd6b2d3b7465590aa4740
+SHA256: ad24f5e508c2fe291c83cd46d6213ea49996ca80bbb00ea309a612af328c8245
+SHA512: 172ac2181c76870840ba2d72a8ffeb6ce57d235ce091656c5eea4b9bec99ad4950ac327b14783cbb03c4c837b90550ab3aa7aebbea2e673b9cd90297bf7e41f1
 Section: 插件
 Description: 在键盘上养只小猫，打字时陪你拍键、跳跃、探头。
  * 按下不同位置的键，经典伸爪的小猫会转头看过去，瞳孔跟着按键和爪尖移动。收爪后回正，闲下来还会四处张望。
@@ -374,14 +374,14 @@ Architecture: iphoneos-arm64e
 Version: 5.2.0-326
 Maintainer: Axs <qiaozhini000@163.com>
 Installed-Size: 1052
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate
 Filename: debs/com.axs.snapper3tag_5.2.0-326_iphoneos-arm64e.deb
-Size: 247098
-MD5sum: d3a39f1c41508d174924c446e720f61d
-SHA1: 6f927a7d987cb486634e4c5b7158252448ff6968
-SHA256: ce4f703dfff793341aced5f467963b96a400847c201a7ad5a09a5f2c719b250f
-SHA512: d77fd00639e5e7c15e60b6dd532d739d48c5e409916101801ec6445f6b53ada2cd40a1e2c2b1cc601294d3745fda21b9bbcea0f252c5cdb7b66982c46e8adc4b
+Size: 758572
+MD5sum: 796684524705b692ae795850bb2d650e
+SHA1: 14ee58b7ca462ebf95890fde303223998fb59c1c
+SHA256: aef6ca75d6f01e8239cda015820a0d3f723954225386f2bdbce5f239406d4ebe
+SHA512: ad88265692a019bfeccbe70b12083cc29e36036c9bed5c62fc734deb5aeedc903fe566c8d21856a1cce38169fea2a09267e313b9ae18b955d388cc51100390d5
 Section: 插件
 Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + OCR识别 + 翻译 + AI互译 + AI问答 + Sileo长按翻译，修复了原snapper3主体插件第7个图标遮挡一半的bug；将菜单工具栏最后一个“关闭”图标进行固定，增加滑动视觉效果。
  * 一、【自定义图标】
@@ -494,15 +494,15 @@ Architecture: iphoneos-arm64e
 Version: 1.2.1
 Maintainer: Jonathan Winger-lang
 Installed-Size: 4148
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, firmware (>= 14.0), preferenceloader
 Conflicts: com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
 Filename: debs/com.jontelang.snapper3_1.2.1_iphoneos-arm64e.deb
-Size: 2269904
-MD5sum: 8b4366fe1323c063a6c40c68c7ddccb7
-SHA1: 28026f7a823ad6c9bca6c68d86a38d95644e3dc8
-SHA256: 81cfa0485f86d50f897ef5a319ca85495e37c97b9034bf4d30ed501e85b685bc
-SHA512: 0429cc48e8b1be2332d528757f64bce4f7ecea73895f53960f98f25e2af3b5383b86340653c82bb34c0fb9e9f3dd54435bbde2bbbd4e6eb2e29f53f8f5e9dfd6
+Size: 3214746
+MD5sum: a1c15e741bc2750a0d5ec4eca52f0e36
+SHA1: a240ca67fade66fa3ae2d25c282994783d81a0a1
+SHA256: 097fcfe425dcb83bc44752ee59df8172daca88269e4798972e78f60f8e65db29
+SHA512: f616ac6a5962c2948ad3b6bc732691447251b9c986a8248ff73dfe5ec2d21ef32029d36898d8d526c3643e76a469ea47be2d25e3e5daf58372e1fabb29b5a3a4
 Section: 插件
 Description: Pin screenshots on the screen.
 Name: Snapper 3
